@@ -2,5 +2,8 @@
 name = "specd"
 version = "0.0.1"
 edition = "2021"
+license-file = "LICENSE"
+description = "Your friendly specification-based HTTP Test Server"
+repository = "https://github.com/herzrasen/specd.git"
 
 [dependencies]
